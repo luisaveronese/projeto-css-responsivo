@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Electrolize', sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+    color: #000;
+}
+
+header {
+    background-color: #e60023;
+    color: #fff;
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header h1 {
+    font-size: 2em;
+}
+
+header nav ul.menu-items {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+header nav ul.menu-items li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+header nav ul.menu-items li a:hover {
+    color: #b0001a;
+}
+
+.conteudo {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.sobre h2 {
+    font-size: 2.2em;
+    margin-bottom: 16px;
+    text-align: center;
+    position: relative;
+    color: #b0001a;
+}
+
+.sobre h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #e60023;
+    margin: 8px auto 32px auto;
+}
+
+.descricao {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.descricao img {
+    max-width: 40%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.descricao h3 {
+    font-size: 1.8em;
+    flex: 1;
+    color: #333;
+}
+
+.container-produtos {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.produtos h2 {
+    font-size: 2.2em;
+    text-align: center;
+    margin-bottom: 16px;
+    color: #b0001a;
+}
+
+.produtos hr {
+    width: 60px;
+    height: 4px;
+    background-color: #e60023;
+    border: none;
+    margin: 0 auto 32px auto;
+}
+
+.lista-produtos ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    list-style: none;
+}
+
+.lista-produtos li {
+    background-color: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 2px solid #e60023;
+}
+
+.lista-produtos li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(230, 0, 35, 0.25);
+}
+
+.lista-produtos img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+.lista-produtos a {
+    display: block;
+    color: #b0001a;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 8px;
+    transition: color 0.2s;
+}
+
+.lista-produtos a:hover {
+    color: #e60023;
+}
+
+.lista-produtos .preco {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #e60023;
+    margin-bottom: 12px;
+}
+
+.lista-produtos .btn-carrinho {
+    background-color: #e60023;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.lista-produtos .btn-carrinho:hover {
+    background-color: #b0001a;
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: #b0001a;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+
+@media screen and (max-width: 767px) {
+    header .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .descricao {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .descricao img {
+        max-width: 80%;
+        margin-bottom: 16px;
+    }
+
+    .lista-produtos ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1023px) {
+    header h1 {
+        font-size: 1.6em;
+    }
+
+    header nav ul.menu-items {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .descricao h3 {
+        font-size: 1.4em;
+    }
+
+    .lista-produtos ul {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-produtos li {
+        padding: 12px;
+    }
+
+    .lista-produtos .btn-carrinho {
+        width: 100%;
+    }
+}
